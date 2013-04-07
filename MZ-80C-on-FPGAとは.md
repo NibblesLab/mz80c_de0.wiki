@@ -1,7 +1,6 @@
 Altera(Terasic)製FPGA学習ボード・DE0(CycloneIII・EP3C16)で動作する、シャープのレトロPCであるMZ-80K/Cシリーズの実装です。
 
 ここで実装の対象としているのは
-
 * MZ-80K
 * MZ-80C
 * MZ-80K2
